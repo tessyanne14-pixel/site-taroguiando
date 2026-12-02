@@ -410,6 +410,36 @@ footer{background:var(--dark);padding:64px 48px 36px;}
 .reveal.v{opacity:1;transform:translateY(0);}
 .delay1{transition-delay:.1s;}.delay2{transition-delay:.2s;}
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+
+/* LEITURAS · tabela comercial 2026 */
+#consultas{background:#fbf7ef!important;}
+.t-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+.t-grid-2{margin-bottom:56px;}
+.t-sub{margin:48px 0 20px;}
+.t-card{background:#fff;border:1px solid var(--lav-border);border-radius:20px;padding:30px 32px;display:flex;flex-direction:column;gap:14px;position:relative;transition:box-shadow .3s,transform .3s;}
+.t-card:hover{box-shadow:0 10px 32px rgba(107,79,160,.12);transform:translateY(-3px);}
+.t-card.featured{background:linear-gradient(135deg,var(--lav-soft),#fff);border-color:var(--lav);}
+.t-top .c-name{font-size:clamp(30px,3vw,38px);margin-bottom:8px;}
+.t-card .c-desc{margin-bottom:0;font-size:15px;}
+.t-card .c-items{margin-bottom:0;}
+.t-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:auto;padding-top:14px;border-top:1px solid var(--lav-soft2);}
+.t-ent{display:block;font-family:'Playfair Display',serif;font-size:13px;font-style:italic;color:#6a5090;}
+.t-prazo{display:block;font-size:12px;color:var(--mid);margin-top:3px;}
+.t-price .c-price{font-size:clamp(28px,3vw,36px);}
+.t-nota{font-size:12px;font-style:italic;color:var(--mid);opacity:.85;}
+.t-chip{display:inline-block;font-family:'Playfair Display SC',serif;font-size:9px;letter-spacing:2px;color:var(--lav-deep);background:var(--lav-soft2);padding:5px 14px;border-radius:20px;margin-bottom:10px;}
+.t-chip-sage{background:#e1ebde;color:#4f6f57;}
+.t-card .c-btn{align-self:flex-start;margin-top:4px;}
+.t-mandala{background:linear-gradient(160deg,#fff,#faf5ec);}
+.proc-block{display:grid;grid-template-columns:1fr 200px;gap:32px;align-items:start;background:#fff;border:1px solid var(--lav-border);border-left:3px solid #8fae97;border-radius:20px;padding:32px 36px;margin-bottom:56px;}
+.proc-block .c-price{display:block;font-size:36px;margin-bottom:6px;}
+.proc-block .c-price-col{text-align:right;}
+@media(max-width:800px){
+  .t-grid{grid-template-columns:1fr;gap:16px;}
+  .t-card{padding:26px 22px;}
+  .proc-block{grid-template-columns:1fr;padding:26px 22px;}
+  .proc-block .c-price-col{text-align:left;}
+}
 </style>
 </head>
 <body>
@@ -494,107 +524,123 @@ footer{background:var(--dark);padding:64px 48px 36px;}
   <div class="wrap">
     <div class="consultas-head reveal">
       <div>
-        <div class="sec-tag dark">Catálogo · Tarô & Radiestesia</div>
-        <div class="sec-title">Consultas</div>
+        <div class="sec-tag dark">Tarô · Radiestesia</div>
+        <div class="sec-title">Leituras de Tarô</div>
         <p class="sec-lead" style="color:var(--mid);">"Qual atendimento é pra você?" Nem todo momento pede o mesmo tipo de leitura.</p>
       </div>
       <div>
         <div class="delivery-note">
           <span style="font-size:22px;flex-shrink:0;">🎧</span>
-          <div><strong>Como funciona o Tarô:</strong> Sem hora marcada e sem chamada. Você me conta o que está vivendo, confirma o pagamento e recebe <strong>áudio detalhado + imagens das cartas</strong> — geralmente no mesmo dia.</div>
+          <div><strong>Como funciona:</strong> sem hora marcada e sem chamada. Você me conta o que está vivendo pelo WhatsApp, confirma o pagamento e recebe fotos das cartas e áudio com a interpretação. As leituras de Tarô são simbólicas: mostram tendências e caminhos, não sentenças.</div>
         </div>
       </div>
     </div>
     <div class="consultas-grid reveal">
-      <div class="c-card featured">
-        <div>
-          <span class="c-hot">✦ Mais pedido</span>
-          <div class="c-name">Templo de Afrodite</div>
-          <p class="c-desc">A consulta por área na temática do amor — quando você tem alguém em mente e precisa entender a dinâmica real.</p>
-          <ul class="c-items">
-            <li>Pensamentos, sentimentos e intenções da outra pessoa</li>
-            <li>Atração e tendência real da relação</li>
-            <li>Análise de você + a pessoa envolvida</li>
-          </ul>
-          <p class="c-entrega"><strong>Entrega:</strong> Áudio + imagens das cartas · Sem hora marcada</p>
-          <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+o+Templo+de+Afrodite" target="_blank" class="c-btn">Solicitar esta leitura →</a>
+    <div class="t-grid">
+      <div class="t-card">
+        <div class="t-top"><div class="c-name">Pergunta Objetiva</div>
+          <p class="c-desc">Para uma questão específica que precisa de um olhar direcionado.</p></div>
+        <ul class="c-items"><li>Observa a situação apresentada, suas tendências e os pontos que merecem atenção</li></ul>
+        <div class="t-foot">
+          <div><span class="t-ent">Fotos das cartas + áudio</span></div>
+          <div class="t-price"><span class="c-price">R$ 55</span></div>
         </div>
-        <div class="c-price-col">
-          <span class="c-price-label">A partir de</span>
-          <span class="c-price">R$100</span>
-        </div>
+        <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+uma+Pergunta+Objetiva" target="_blank" class="c-btn">Fazer minha pergunta →</a>
       </div>
-      <div class="c-card">
-        <div>
-          <div class="c-name">Consulta por Área</div>
-          <p class="c-desc">A mesma profundidade — mas você escolhe a área: trabalho, dinheiro, carreira, espiritualidade ou saúde.</p>
-          <ul class="c-items">
-            <li>Uma área à sua escolha com total profundidade</li>
-            <li>Análise do momento + tendências + orientação prática</li>
-            <li>Trabalho · Dinheiro · Espiritualidade · Saúde · Carreira</li>
-          </ul>
-          <p class="c-entrega"><strong>Entrega:</strong> Áudio + imagens das cartas · Sem hora marcada</p>
-          <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+uma+consulta+por+área+específica" target="_blank" class="c-btn">Escolher minha área →</a>
+      <div class="t-card featured">
+        <div class="t-top"><span class="c-hot">✦ Mais pedido</span><div class="c-name">Templo de Afrodite</div>
+          <p class="c-desc">Para compreender a dinâmica de uma relação amorosa.</p></div>
+        <ul class="c-items"><li>Observa simbolicamente você, a outra pessoa e o que existe entre vocês</li><li>Sete casas, 14 cartas, um par de conselho e uma carta extra de outro oráculo</li><li>Pensamentos, sentimentos, atração, dinâmica da relação e tendências possíveis</li></ul><p class="t-nota">É uma leitura simbólica: não comprova o que outra pessoa pensa ou sente.</p>
+        <div class="t-foot">
+          <div><span class="t-ent">Fotos + áudio detalhado</span></div>
+          <div class="t-price"><span class="c-price">R$ 139</span></div>
         </div>
-        <div class="c-price-col">
-          <span class="c-price-label">A partir de</span>
-          <span class="c-price">R$100</span>
-        </div>
+        <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+o+Templo+de+Afrodite" target="_blank" class="c-btn">Quero esta leitura →</a>
       </div>
-      <div class="c-card">
-        <div>
-          <div class="c-name">Leitura de Duas Áreas</div>
-          <p class="c-desc">Quando uma coisa interfere na outra — amor + trabalho, amor + dinheiro, trabalho + espiritualidade.</p>
-          <ul class="c-items">
-            <li>Análise cruzada das duas áreas escolhidas</li>
-            <li>Como uma influencia e bloqueia a outra</li>
-            <li>Orientação prática para cada uma delas</li>
-          </ul>
-          <p class="c-entrega"><strong>Entrega:</strong> Áudio + imagens das cartas</p>
-          <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+a+leitura+de+duas+áreas" target="_blank" class="c-btn">Solicitar esta leitura →</a>
+      <div class="t-card">
+        <div class="t-top"><div class="c-name">Leitura Direcionada</div>
+          <p class="c-desc">Para quando uma área da sua vida ocupa muito espaço e uma pergunta isolada não basta.</p></div>
+        <ul class="c-items"><li>Você escolhe o foco: amor, trabalho, dinheiro, espiritualidade ou outra área</li><li>Observa o momento, as dificuldades, os pontos de atenção e os caminhos possíveis</li><li>Permite várias perguntas sobre o mesmo tema</li></ul>
+        <div class="t-foot">
+          <div><span class="t-ent">Fotos + áudio</span></div>
+          <div class="t-price"><span class="c-price">R$ 139</span></div>
         </div>
-        <div class="c-price-col">
-          <span class="c-price-label">A partir de</span>
-          <span class="c-price">R$180</span>
-        </div>
+        <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+a+Leitura+Direcionada" target="_blank" class="c-btn">Escolher minha área →</a>
       </div>
-      <div class="c-card">
-        <div>
-          <div class="c-name">Mandala Astrológica</div>
-          <p class="c-desc">Quando a vida inteira parece bagunçada — você quer entender os ciclos e o que está sendo pedido de você agora.</p>
-          <ul class="c-items">
-            <li>Leitura geral e completa do seu momento de vida</li>
-            <li>Conexões entre todas as áreas</li>
-            <li>Aprofundamento opcional em qualquer tema (+R$30)</li>
-          </ul>
-          <p class="c-entrega"><strong>Entrega:</strong> Áudio + imagens · Pode levar mais de um dia</p>
-          <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+a+Mandala+Astrológica" target="_blank" class="c-btn">Solicitar esta leitura →</a>
+      <div class="t-card">
+        <div class="t-top"><div class="c-name">Jornada do Amor</div>
+          <p class="c-desc">Para olhar a dinâmica amorosa e também o seu próprio posicionamento diante dela.</p></div>
+        <ul class="c-items"><li>Inclui o Templo de Afrodite</li><li>Mais uma tiragem para você: o que talvez não esteja enxergando, o que dificulta o caminho, o aprendizado do momento e um possível próximo passo</li></ul>
+        <div class="t-foot">
+          <div><span class="t-ent">Fotos + áudios</span></div>
+          <div class="t-price"><span class="c-price">R$ 175</span></div>
         </div>
-        <div class="c-price-col">
-          <span class="c-price-label">A partir de</span>
-          <span class="c-price">R$220</span>
-          <span class="c-price-note">+R$30 aprofundamento</span>
-        </div>
+        <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+a+Jornada+do+Amor" target="_blank" class="c-btn">Quero esta leitura →</a>
       </div>
-      <div class="c-card">
-        <div>
-          <div class="c-name">Processo Energético</div>
-          <p class="c-desc">Quando tudo parece travado. Nas finanças, nos relacionamentos, no corpo. É investigação e destrave com Radiestesia.</p>
-          <ul class="c-items">
-            <li>Tarô para identificar padrões e bloqueios</li>
-            <li>Radiestesia: avaliação energética completa</li>
-            <li>Reprogramação vibracional personalizada</li>
-          </ul>
-          <p class="c-entrega"><strong>Entrega:</strong> Processo + sessões, sem hora marcada</p>
-          <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+saber+sobre+o+Processo+Energético" target="_blank" class="c-btn">Quero saber mais →</a>
+      <div class="t-card">
+        <div class="t-top"><div class="c-name">Duas Áreas, Uma Mesma História</div>
+          <p class="c-desc">Para quando duas áreas importantes da sua vida estão conectadas.</p></div>
+        <ul class="c-items"><li>Amor e trabalho, dinheiro e vida pessoal, ou outras que se influenciam</li><li>Observa cada área e a relação entre elas, com pontos de atenção e caminhos possíveis</li></ul>
+        <div class="t-foot">
+          <div><span class="t-ent">Fotos + áudio</span></div>
+          <div class="t-price"><span class="c-price">R$ 195</span></div>
         </div>
-        <div class="c-price-col">
-          <span class="c-price-label">A partir de</span>
-          <span class="c-price">R$397</span>
+        <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+a+leitura+Duas+Áreas,+Uma+Mesma+História" target="_blank" class="c-btn">Quero esta leitura →</a>
+      </div>
+      <div class="t-card">
+        <div class="t-top"><span class="t-chip t-chip-sage">Personalizada</span><div class="c-name">Leitura Investigativa</div>
+          <p class="c-desc">Para situações complexas, confusas ou que pedem uma investigação mais aprofundada.</p></div>
+        <ul class="c-items"><li>Leitura personalizada: diferentes métodos e tiragens conforme a questão central</li><li>O atendimento começa pela compreensão da questão, para avaliar se esta é a modalidade certa</li></ul>
+        <div class="t-foot">
+          <div><span class="t-ent">Definida no atendimento</span></div>
+          <div class="t-price"><span class="c-price">R$ 277</span></div>
         </div>
+        <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+saber+sobre+a+Leitura+Investigativa" target="_blank" class="c-btn">Conversar sobre minha situação →</a>
       </div>
     </div>
-
+    <div class="t-sub reveal"><div class="sec-tag dark">Mandalas · duas modalidades</div><p class="sec-lead" style="color:var(--mid);max-width:640px;">A <strong>Mandala Essencial</strong> chega em áudio e fotos. A <strong>Mandala Completa Anual 2027</strong> chega somente em PDF.</p></div>
+    <div class="t-grid t-grid-2">
+      <div class="t-card t-mandala">
+        <div class="t-top"><span class="t-chip">Áudio + fotos</span><div class="c-name">Mandala Essencial</div>
+          <p class="c-desc">Uma leitura ampla para observar diferentes áreas da vida em um período que você escolhe: trimestre, semestre ou ano.</p></div>
+        <ul class="c-items">
+          <li>13 pares de cartas: 12 casas e uma síntese central, organizadas por eixos</li>
+          <li>Mental, finanças, expressão, lar, amor, trabalho, parceiro, alma, projetos, futuro próximo, social e conselho</li>
+          <li>Depois de receber, você pode pedir o aprofundamento de até duas áreas, em até três dias</li>
+        </ul>
+        <div class="t-foot"><div><span class="t-ent">Fotos + áudio detalhado</span><span class="t-prazo">Prazo: até 7 dias úteis</span></div>
+          <div class="t-price"><span class="c-price">R$ 240</span></div></div>
+        <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+a+Mandala+Essencial" target="_blank" class="c-btn">Quero a Mandala Essencial →</a>
+      </div>
+      <div class="t-card t-mandala">
+        <div class="t-top"><span class="t-chip t-chip-sage">Somente PDF · sem áudio</span><div class="c-name">Mandala Completa Anual 2027</div>
+          <p class="c-desc">Um mapa anual para observar as diferentes áreas da vida e as tendências dos quatro trimestres de 2027.</p></div>
+        <ul class="c-items">
+          <li>12 áreas, síntese e tendências dos quatro trimestres</li>
+          <li>Análise aprofundada dos eixos e mandala visual com as cartas utilizadas</li>
+          <li>Cores, cristais e aromas personalizados conforme os arcanos</li>
+        </ul>
+        <div class="t-foot"><div><span class="t-ent">Entrega exclusivamente em PDF</span><span class="t-prazo">Prazo: até 7 dias úteis</span></div>
+          <div class="t-price"><span class="c-price">R$ 347</span></div></div>
+        <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+a+Mandala+Completa+Anual+2027" target="_blank" class="c-btn">Quero a Mandala Completa →</a>
+      </div>
+    </div>
+    </div>
+    <div class="proc-block reveal">
+      <div>
+        <div class="sec-tag dark">Radiestesia</div>
+        <div class="c-name">Processo Energético</div>
+        <p class="c-desc">Quando tudo parece travado: nas finanças, nos relacionamentos, no corpo. Investigação e destrave com Radiestesia e Radiônica.</p>
+        <ul class="c-items">
+          <li>Tarô para identificar padrões e bloqueios</li>
+          <li>Radiestesia: avaliação energética completa</li>
+          <li>Reprogramação vibracional personalizada</li>
+        </ul>
+        <p class="c-entrega"><strong>Entrega:</strong> Processo + sessões, sem hora marcada</p>
+      </div>
+      <div class="c-price-col"><span class="c-price">R$ 397</span>
+        <a href="https://wa.me/5519998140787?text=Oi+Tessy!+Quero+saber+sobre+o+Processo+Energ%C3%A9tico" target="_blank" class="c-btn">Quero saber mais →</a></div>
+    </div>
     <div class="wa-wrap reveal">
       <div class="wa-head">
         <div class="wa-icon-circle"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
@@ -604,11 +650,15 @@ footer{background:var(--dark);padding:64px 48px 36px;}
         <div><span class="wa-label">Atendimento (opcional)</span>
           <select class="wa-sel" id="wa-atend" onchange="atualizarWA()">
             <option value="">— escolher depois —</option>
-            <option value="Templo de Afrodite — Amor (R$100)">Templo de Afrodite — Amor (R$100)</option>
-            <option value="Consulta por Área Específica (R$100)">Consulta por Área (R$100)</option>
-            <option value="Leitura de Duas Áreas (R$180)">Leitura de Duas Áreas (R$180)</option>
-            <option value="Mandala Astrológica (R$220)">Mandala Astrológica (R$220)</option>
-            <option value="Processo Energético/Radiestesia (R$397)">Processo Energético (R$397)</option>
+            <option value="Pergunta Objetiva (R$ 55)">Pergunta Objetiva (R$ 55)</option>
+            <option value="Templo de Afrodite (R$ 139)">Templo de Afrodite (R$ 139)</option>
+            <option value="Leitura Direcionada (R$ 139)">Leitura Direcionada (R$ 139)</option>
+            <option value="Jornada do Amor (R$ 175)">Jornada do Amor (R$ 175)</option>
+            <option value="Duas Áreas, Uma Mesma História (R$ 195)">Duas Áreas, Uma Mesma História (R$ 195)</option>
+            <option value="Mandala Essencial (R$ 240)">Mandala Essencial (R$ 240)</option>
+            <option value="Mandala Completa Anual 2027 - PDF (R$ 347)">Mandala Completa Anual 2027 · PDF (R$ 347)</option>
+            <option value="Leitura Investigativa (R$ 277)">Leitura Investigativa (R$ 277)</option>
+            <option value="Processo Energético/Radiestesia (R$ 397)">Processo Energético (R$ 397)</option>
             <option value="Heal Your Life® — Sessão de Clareza Gratuita">HYL — Sessão de Clareza Gratuita</option>
           </select>
         </div>
@@ -814,9 +864,10 @@ O que estou vivendo:</div>
         <div class="sec-tag dark">Dúvidas frequentes</div>
         <div class="sec-title" style="margin-bottom:40px;">Perguntas<br>frequentes</div>
         <div class="faq-list">
-          <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Como funciona a consulta de Tarô?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Sem hora marcada e sem chamada. Você me conta o que está vivendo pelo WhatsApp, confirma o pagamento e eu preparo sua leitura. Você recebe áudio detalhado + imagens das cartas — geralmente no mesmo dia.</div></div></div>
+          <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Como funciona a consulta de Tarô?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Sem hora marcada e sem chamada. Você me conta o que está vivendo pelo WhatsApp, confirma o pagamento e eu preparo sua leitura. Você recebe as fotos das cartas e o áudio com a interpretação (a Mandala Completa Anual é entregue somente em PDF) — geralmente no mesmo dia.</div></div></div>
+          <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Qual a diferença entre Mandala Essencial e Mandala Completa?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">A Mandala Essencial é uma leitura em áudio e fotos, para o trimestre, semestre ou ano que você escolher, com 13 pares de cartas. A Mandala Completa Anual 2027 é um PDF, sem áudio, com 12 áreas, síntese, os quatro trimestres de 2027, a mandala visual e cores, cristais e aromas personalizados.</div></div></div>
           <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">E o Heal Your Life® — como funciona?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">As sessões de Heal Your Life® são via Zoom, com horário agendado. Começamos pela Sessão de Clareza Gratuita de 30 minutos. Após a sessão gratuita, apresento a jornada de 2 meses e você decide se quer seguir.</div></div></div>
-          <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Em quanto tempo você entrega o Tarô?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Geralmente no mesmo dia. A Mandala Astrológica pode levar um pouco mais. Se houver qualquer imprevisto, aviso antes.</div></div></div>
+          <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Em quanto tempo você entrega o Tarô?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Geralmente no mesmo dia. As duas Mandalas têm prazo de até 7 dias úteis. Se houver qualquer imprevisto, aviso antes.</div></div></div>
           <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Quais formas de pagamento?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Brasil: Pix ou link de pagamento para cartão. Internacional: Wise ou PayPal. Parcelamento disponível — me pergunte as opções.</div></div></div>
           <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Heal Your Life® substitui psicoterapia?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Não. É uma metodologia de desenvolvimento pessoal — não substitui acompanhamento médico ou psicológico. Mas complementa de forma muito poderosa. Sempre tenho referências de profissionais para indicar quando necessário.</div></div></div>
           <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Posso combinar Tarô com Heal Your Life®?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Sim — e funciona muito bem juntos. O Tarô entende o momento presente, a Radiestesia identifica bloqueios e o HYL vai à raiz dos padrões. O resultado é mais profundo e duradouro.</div></div></div>
@@ -867,10 +918,14 @@ O que estou vivendo:</div>
     <div>
       <span class="f-col-title">Consultas</span>
       <ul class="f-links">
+        <li><a href="#consultas">Pergunta Objetiva</a></li>
         <li><a href="#consultas">Templo de Afrodite</a></li>
-        <li><a href="#consultas">Consulta por Área</a></li>
-        <li><a href="#consultas">Leitura de Duas Áreas</a></li>
-        <li><a href="#consultas">Mandala Astrológica</a></li>
+        <li><a href="#consultas">Leitura Direcionada</a></li>
+        <li><a href="#consultas">Jornada do Amor</a></li>
+        <li><a href="#consultas">Duas Áreas, Uma Mesma História</a></li>
+        <li><a href="#consultas">Mandala Essencial</a></li>
+        <li><a href="#consultas">Mandala Completa Anual 2027</a></li>
+        <li><a href="#consultas">Leitura Investigativa</a></li>
         <li><a href="#consultas">Processo Energético</a></li>
       </ul>
     </div>
